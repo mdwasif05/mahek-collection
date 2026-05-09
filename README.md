@@ -1,7 +1,5 @@
 # 🌸 Mahek Collection – Elegant Ladies Fashion Boutique Website
 
-A modern, responsive, and elegant fashion boutique website designed for ladies garments shops. This project showcases stylish ethnic and western wear collections with a feminine pastel-themed UI, interactive shopping experience, fashion blogs, customer reviews, WhatsApp integration, and fashion reels.
-
 The website is specially designed for small businesses and local fashion boutiques to build a professional online presence and connect with customers easily.
 
 ## ✨ Features
