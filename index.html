@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Grace Meets Fashion</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+body {margin:0;font-family:'Poppins',sans-serif;background:#fff5f7;color:#333;}
+header {display:flex;justify-content:space-between;align-items:center;padding:15px 40px;background:white;box-shadow:0 2px 8px rgba(0,0,0,0.05);}
+header h1 {font-family:'Playfair Display';color:#d63384;}
+nav a {margin:0 15px;text-decoration:none;color:#444;font-weight:500;}
+.hero {background:linear-gradient(rgba(255,182,193,0.3),rgba(255,182,193,0.3)),url('https://images.unsplash.com/photo-1521335629791-ce4aec67dd53');background-size:cover;height:80vh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;color:#222;}
+.hero h2 {font-size:42px;font-family:'Playfair Display';}
+.btn {background:#d63384;color:white;padding:12px 25px;border:none;border-radius:25px;margin-top:20px;cursor:pointer;}
+.section {padding:60px 40px;text-align:center;}
+.categories {display:flex;gap:20px;justify-content:center;flex-wrap:wrap;}
+.card {background:white;padding:20px;border-radius:15px;box-shadow:0 4px 10px rgba(0,0,0,0.05);width:200px;}
+.products {display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px;}
+.product {background:white;border-radius:15px;padding:15px;box-shadow:0 4px 10px rgba(0,0,0,0.05);}
+.product img {width:100%;border-radius:10px;}
+.badge {background:gold;color:white;padding:3px 8px;border-radius:5px;font-size:12px;}
+.about, .contact {max-width:800px;margin:auto;}
+form input, form textarea {width:100%;padding:10px;margin:10px 0;border-radius:8px;border:1px solid #ccc;}
+footer {text-align:center;padding:20px;background:#ffe4ec;}
+@media(max-width:768px){header{flex-direction:column;}}
+
+.whatsapp-btn {
+  display: inline-block;
+  background: #25D366;
+  color: white;
+  padding: 12px 20px;
+  border-radius: 25px;
+  text-decoration: none;
+  font-weight: 500;
+  margin-top: 10px;
+}
+.whatsapp-btn:hover {
+  background: #1ebe5d;
+}
+.product img {
+  transition: 0.4s;
+}
+
+.product:hover img {
+  transform: scale(1.05);
+}
+.btn:hover{
+  transform: translateY(-2px);
+  transition: 0.3s;
+}
+
+</style>
+</head>
+<body>
+<header>
+<h1>Mahek Collection</h1>
+<nav>
+<a href="#">Home</a>
+<a href="#products">Shop</a>
+<a href="#about">About</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+
+<section class="hero">
+<h2>Grace Meets Fashion – Discover Your Style</h2>
+<button class="btn">Shop Now</button>
+</section>
+
+<section class="section">
+<h2>Categories</h2>
+<div class="categories">
+<div class="card">Sarees</div>
+<div class="card">Kurtis</div>
+<div class="card">Western Wear</div>
+<div class="card">Accessories</div>
+</div>
+</section>
+
+<section class="section" id="products">
+<div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px; margin-bottom:20px;">
+
+  <h2 style="margin:0;">Product Showcase</h2>
+
+  <a href="size-guide.html" class="btn" style="margin:0;">
+    📏 Size Guide
+  </a>
+
+</div>
+<div class="products">
+<div class="product">
+<span class="badge">Best Seller</span>
+<img src="https://images.unsplash.com/photo-1618354691373-d851c5c3a990">
+<h3>Elegant T-Shirt</h3>
+<p>₹1199</p>
+</div>
+<div class="product">
+<img src="https://images.unsplash.com/photo-1585487000160-6ebcfceb0d03">
+<h3>Stylish Kurti</h3>
+<p>₹999</p>
+</div>
+<div class="product">
+<img src="https://images.unsplash.com/photo-1764928947261-f5687e0faa4a?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D">
+<h3>Indian Kurti</h3>
+<p>₹1299</p>
+</div>
+<div class="product">
+<img src="https://images.unsplash.com/photo-1652691871875-41ccac4296f6?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTl8fEluZGlhbiUyMGdpcmwlMjBpbiUyMHN1aXQlMjBzYWx3YXJ8ZW58MHx8MHx8fDA%3D">
+<h3>Traditional Suit</h3>
+<p>₹1499</p>
+</div>
+</div>
+</section>
+
+<section class="section">
+<h2>Fashion Reels</h2>
+
+<video controls autoplay muted loop
+style="
+width:100%;
+max-width:320px;
+border-radius:15px;
+box-shadow:0 4px 10px rgba(0,0,0,0.1);
+">
+  <source src="summer-reel.mp4" type="video/mp4">
+</video>
+
+<video controls autoplay muted loop
+style="
+width:100%;
+max-width:320px;
+border-radius:15px;
+box-shadow:0 4px 10px rgba(0,0,0,0.1);
+">
+  <source src="eid-reel.mp4" type="video/mp4">
+</video>
+
+<video controls autoplay muted loop
+style="
+width:100%;
+max-width:320px;
+border-radius:15px;
+box-shadow:0 4px 10px rgba(0,0,0,0.1);
+">
+  <source src="kurti-reel.mp4" type="video/mp4">
+</video>
+
+</section>
+
+<section class="section about" id="about">
+<h2>About Us</h2>
+<p>Our journey began with a passion for bringing elegance and comfort to every woman’s wardrobe. We believe fashion should be beautiful, affordable, and empowering.</p>
+<h3>Meet the Founder</h3>
+<p><strong>Name:</strong> Mahek Collection </p>
+<p><strong>Owner:</strong> Mohd Farhan</p>
+<p><strong>Experience:</strong> 5+ years in fashion and garment styling</p>
+<p><strong>Speciality:</strong> Sarees, Kurtis, and Custom Styling</p>
+<p><strong>Mission:</strong> To provide elegant, comfortable, and affordable fashion for every woman.</p>
+
+<p><strong>Our Values:</strong> Elegance, Comfort, and Affordability</p>
+</section>
+
+<section class="section contact" id="contact">
+<h2>Need help choosing outfit ?👗</h2>
+<form onsubmit="sendMessage(event)">
+<input type="text" id="name" placeholder="Your Name" required>
+<input type="tel" id="phone" placeholder="Your Contact Number" required>
+<textarea id="address" placeholder="Your Full Address" required></textarea>
+<textarea id="message" placeholder="Your Message"></textarea>
+<button class="btn">Send Message</button>
+</form>
+
+<script>
+function sendMessage(e){
+  e.preventDefault();
+
+  const name = document.getElementById('name').value;
+  const phone = document.getElementById('phone').value;
+  const address = document.getElementById('address').value;
+  const message = document.getElementById('message').value;
+
+  const phoneNumber = "918879424534";
+  const text = `Hello, my name is ${name}.\nContact: ${phone}.\nAddress: ${address}.\nMessage: ${message}`;
+  const url = "https://wa.me/" + phoneNumber + "?text=" + encodeURIComponent(text);
+
+  window.open(url, '_blank');
+}
+</script>
+
+<p>📍 Leelaha Rastipur Raniganj Pratapgarh 230304</p>
+<p>📞 +91 8173965024</p>
+<p>📧 mahekcollection@gmail.com</p>
+<p style="font-size:16px; margin-top:10px;">
+🕒 <strong>Opening Hours:</strong><br>
+Monday - Saturday: 09:30 AM – 06:00 PM
+</p>
+
+<p style="font-size:16px; color:#d63384;">
+🚪 <strong>Sunday Closed</strong>
+</p>
+<p><a href="https://wa.me/918879424534" target="_blank" class="whatsapp-btn">
+💬 Chat on WhatsApp
+</a></p>
+<iframe src="https://maps.google.com/maps?q=Raniganj Pratapgarh Uttar Pradesh&t=&z=13&ie=UTF8&iwloc=&output=embed" width="100%" height="200"></iframe>
+</section>
+
+<!-- BLOG SECTION -->
+<section class="section" id="blog">
+  <h2>Fashion Blog</h2>
+
+  <div class="categories" style="gap:25px;">
+
+    <div class="card" style="width:280px;text-align:left;">
+      <h3>Summer Fashion 2026</h3>
+      <p>Stay cool & stylish this summer.</p>
+      <button class="btn" onclick="openBlog(1)">Read More</button>
+    </div>
+
+    <div class="card" style="width:280px;text-align:left;">
+      <h3>Bakra Eid Special</h3>
+      <p>Elegant outfit ideas for Eid.</p>
+      <button class="btn" onclick="openBlog(2)">Read More</button>
+    </div>
+
+    <div class="card" style="width:280px;text-align:left;">
+      <h3>Daily Kurti Styling</h3>
+      <p>Simple & elegant daily looks.</p>
+      <button class="btn" onclick="openBlog(3)">Read More</button>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- BLOG MODAL -->
+<div id="blogModal" style="display:none;position:fixed;top:0;left:0;width:100%;height:100%;background:rgba(0,0,0,0.6);justify-content:center;align-items:center;">
+  <div style="background:white;padding:20px;border-radius:10px;max-width:600px;width:90%;max-height:80%;overflow:auto;">
+    <h2 id="blogTitle"></h2>
+    <p id="blogContent"></p>
+    <button class="btn" onclick="closeBlog()">Close</button>
+  </div>
+</div>
+
+
+<!-- SCRIPT -->
+<script>
+function openBlog(id){
+  const title = document.getElementById('blogTitle');
+  const content = document.getElementById('blogContent');
+
+  if(id === 1){
+    title.innerText = "Summer Fashion 2026: Stay Cool & Stylish";
+    content.innerText = "Summer is the perfect time to refresh your wardrobe with breathable fabrics like cotton. Choose pastel shades and comfortable outfits like kurtis, dresses, and lightweight sarees.";
+  }
+
+  if(id === 2){
+    title.innerText = "Bakra Eid Special: Elegant Outfit Ideas";
+    content.innerText = "Celebrate Bakra Eid with beautiful ethnic wear like embroidered kurtis, designer sarees, and elegant dupatta sets. Choose rich festive colors and statement accessories.";
+  }
+
+  if(id === 3){
+    title.innerText = "Daily Wear Kurti Styling Guide";
+    content.innerText = "Pair kurtis with jeans or leggings for a stylish everyday look. Keep accessories minimal and focus on comfort and elegance.";
+  }
+
+  document.getElementById('blogModal').style.display = 'flex';
+}
+
+function closeBlog(){
+  document.getElementById('blogModal').style.display = 'none';
+}
+</script>
+
+<!-- Customer Reviews Section -->
+<section class="section" id="reviews">
+<h2>Customer Reviews</h2>
+
+<div class="categories" style="gap:25px;">
+
+<div class="card" style="width:280px;text-align:left;">
+<p style="font-size:20px; color:#f4b400;">★★★★★</p>
+<p>"Beautiful quality sarees and very fast response on WhatsApp. Loved the collection!"</p>
+<h4 style="margin-top:15px; color:#d63384;">— Sana Khan</h4>
+</div>
+
+<div class="card" style="width:280px;text-align:left;">
+<p style="font-size:20px; color:#f4b400;">★★★★★</p>
+<p>"The kurti fitting was perfect and fabric quality is amazing. Highly recommended!"</p>
+<h4 style="margin-top:15px; color:#d63384;">— Ayesha Fatima</h4>
+</div>
+
+<div class="card" style="width:280px;text-align:left;">
+<p style="font-size:20px; color:#f4b400;">★★★★★</p>
+<p>"Very elegant festive collection for Bakra Eid. Totally worth the price!"</p>
+<h4 style="margin-top:15px; color:#d63384;">— Hina Parveen</h4>
+</div>
+
+</div>
+</section>
+
+<footer>
+<p>© 2026 Mahek Collection. All Rights Reserved.</p>
+</footer>
+</body>
+</html>
